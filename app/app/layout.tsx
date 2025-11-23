@@ -3,7 +3,7 @@ import { SiteHeader } from "@/components/site-header";
 import { SidebarInset, SidebarProvider } from "@/components/ui/sidebar";
 import type { Metadata } from "next";
 export const metadata: Metadata = {
-  title: "My App",
+  title: "INFRAGEN-APP",
   description: "App description",
 };
 export default function AppLayout({ children }: { children: React.ReactNode }) {

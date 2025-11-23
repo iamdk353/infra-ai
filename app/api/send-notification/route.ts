@@ -24,8 +24,9 @@ const notifications = [
   {
     web: {
       notification: {
-        title: "Infra-AI Reminder",
-        body: "Revisit Infra-AI today — your AI-powered productivity boost awaits.",
+        title: "Infragen Reminder",
+        body: "Revisit Infragen today — your AI-powered productivity boost awaits.",
+        icon: "https://infra-ai-dun.vercel.app/logo.svg",
       },
       data: { url: "https://infra-ai-dun.vercel.app/app" },
     },
@@ -34,7 +35,8 @@ const notifications = [
     web: {
       notification: {
         title: "Boost Your Company",
-        body: "Infra-AI can help your company improve instantly. Come back and try it now.",
+        body: "Infragen can help your company improve instantly. Come back and try it now.",
+        icon: "https://infra-ai-dun.vercel.app/logo.svg",
       },
       data: { url: "https://infra-ai-dun.vercel.app/app" },
     },
@@ -43,7 +45,8 @@ const notifications = [
     web: {
       notification: {
         title: "Need Efficiency?",
-        body: "Infra-AI automates workflows and insights. Revisit and experience the upgrade.",
+        body: "Infragen automates workflows and insights. Revisit and experience the upgrade.",
+        icon: "https://infra-ai-dun.vercel.app/logo.svg",
       },
       data: { url: "https://infra-ai-dun.vercel.app/app" },
     },
@@ -52,7 +55,8 @@ const notifications = [
     web: {
       notification: {
         title: "Your Smart Assistant",
-        body: "Infra-AI is ready with smarter suggestions. Return and explore new features.",
+        body: "Infragen is ready with smarter suggestions. Return and explore new features.",
+        icon: "https://infra-ai-dun.vercel.app/logo.svg",
       },
       data: { url: "https://infra-ai-dun.vercel.app/app" },
     },
@@ -61,7 +65,8 @@ const notifications = [
     web: {
       notification: {
         title: "Transform Your Ops",
-        body: "Let Infra-AI optimize your operations. Come back and unlock improvements.",
+        body: "Let Infragen optimize your operations. Come back and unlock improvements.",
+        icon: "https://infra-ai-dun.vercel.app/logo.svg",
       },
       data: { url: "https://infra-ai-dun.vercel.app/app" },
     },
@@ -70,7 +75,8 @@ const notifications = [
     web: {
       notification: {
         title: "Discover Insights",
-        body: "Infra-AI generates actionable insights for your team. Revisit to see more.",
+        body: "Infragen generates actionable insights for your team. Revisit to see more.",
+        icon: "https://infra-ai-dun.vercel.app/logo.svg",
       },
       data: { url: "https://infra-ai-dun.vercel.app/app" },
     },
@@ -79,7 +85,8 @@ const notifications = [
     web: {
       notification: {
         title: "Welcome Back?",
-        body: "Infra-AI has new improvements waiting. Return and boost your efficiency.",
+        body: "Infragen has new improvements waiting. Return and boost your efficiency.",
+        icon: "https://infra-ai-dun.vercel.app/logo.svg",
       },
       data: { url: "https://infra-ai-dun.vercel.app/app" },
     },
@@ -88,7 +95,8 @@ const notifications = [
     web: {
       notification: {
         title: "Improve Your Workflow",
-        body: "Your AI tool Infra-AI can streamline tasks. Revisit and enhance performance.",
+        body: "Your AI tool Infragen can streamline tasks. Revisit and enhance performance.",
+        icon: "https://infra-ai-dun.vercel.app/logo.svg",
       },
       data: { url: "https://infra-ai-dun.vercel.app/app" },
     },
@@ -97,7 +105,8 @@ const notifications = [
     web: {
       notification: {
         title: "AI Upgrade Available",
-        body: "Infra-AI is evolving — come back to experience upgraded AI insights.",
+        body: "Infragen is evolving — come back to experience upgraded AI insights.",
+        icon: "https://infra-ai-dun.vercel.app/logo.svg",
       },
       data: { url: "https://infra-ai-dun.vercel.app/app" },
     },
@@ -106,7 +115,8 @@ const notifications = [
     web: {
       notification: {
         title: "Your AI Partner",
-        body: "Infra-AI is ready to help improve your company processes. Return anytime.",
+        body: "Infragen is ready to help improve your company processes. Return anytime.",
+        icon: "https://infra-ai-dun.vercel.app/logo.svg",
       },
       data: { url: "https://infra-ai-dun.vercel.app/app" },
     },
@@ -115,7 +125,8 @@ const notifications = [
     web: {
       notification: {
         title: "Stay Ahead",
-        body: "Use Infra-AI to stay ahead with real-time intelligent recommendations. Revisit now.",
+        body: "Use Infragen to stay ahead with real-time intelligent recommendations. Revisit now.",
+        icon: "https://infra-ai-dun.vercel.app/logo.svg",
       },
       data: { url: "https://infra-ai-dun.vercel.app/app" },
     },
@@ -124,7 +135,8 @@ const notifications = [
     web: {
       notification: {
         title: "Optimize Today",
-        body: "Infra-AI can help optimize your daily operations. Visit again to continue.",
+        body: "Infragen can help optimize your daily operations. Visit again to continue.",
+        icon: "https://infra-ai-dun.vercel.app/logo.svg",
       },
       data: { url: "https://infra-ai-dun.vercel.app/app" },
     },
@@ -133,7 +145,8 @@ const notifications = [
     web: {
       notification: {
         title: "Improve Team Output",
-        body: "Encourage your team with AI-powered tools from Infra-AI. Come back and explore.",
+        body: "Encourage your team with AI-powered tools from Infragen. Come back and explore.",
+        icon: "https://infra-ai-dun.vercel.app/logo.svg",
       },
       data: { url: "https://infra-ai-dun.vercel.app/app" },
     },
@@ -142,7 +155,8 @@ const notifications = [
     web: {
       notification: {
         title: "Your AI Dashboard Awaits",
-        body: "Return to Infra-AI to view new insights and performance metrics.",
+        body: "Return to Infragen to view new insights and performance metrics.",
+        icon: "https://infra-ai-dun.vercel.app/logo.svg",
       },
       data: { url: "https://infra-ai-dun.vercel.app/app" },
     },
@@ -151,7 +165,8 @@ const notifications = [
     web: {
       notification: {
         title: "Smart Tools Ready",
-        body: "Infra-AI tools are ready to help boost efficiency across your company. Revisit now.",
+        body: "Infragen tools are ready to help boost efficiency across your company. Revisit now.",
+        icon: "https://infra-ai-dun.vercel.app/logo.svg",
       },
       data: { url: "https://infra-ai-dun.vercel.app/app" },
     },
@@ -160,7 +175,8 @@ const notifications = [
     web: {
       notification: {
         title: "AI That Works for You",
-        body: "Let Infra-AI handle repetitive work. Return to continue improving operations.",
+        body: "Let Infragen handle repetitive work. Return to continue improving operations.",
+        icon: "https://infra-ai-dun.vercel.app/logo.svg",
       },
       data: { url: "https://infra-ai-dun.vercel.app/app" },
     },
@@ -169,7 +185,8 @@ const notifications = [
     web: {
       notification: {
         title: "Level Up Productivity",
-        body: "Your company can achieve more with Infra-AI. Revisit and unlock AI-powered insights.",
+        body: "Your company can achieve more with Infragen. Revisit and unlock AI-powered insights.",
+        icon: "https://infra-ai-dun.vercel.app/logo.svg",
       },
       data: { url: "https://infra-ai-dun.vercel.app/app" },
     },
@@ -178,7 +195,8 @@ const notifications = [
     web: {
       notification: {
         title: "Your Daily AI Boost",
-        body: "Start your day with smarter tools — revisit Infra-AI now.",
+        body: "Start your day with smarter tools — revisit Infragen now.",
+        icon: "https://infra-ai-dun.vercel.app/logo.svg",
       },
       data: { url: "https://infra-ai-dun.vercel.app/app" },
     },
@@ -187,7 +205,8 @@ const notifications = [
     web: {
       notification: {
         title: "AI Improvements Waiting",
-        body: "Infra-AI has new optimizations ready for you. Come back and check them out.",
+        body: "Infragen has new optimizations ready for you. Come back and check them out.",
+        icon: "https://infra-ai-dun.vercel.app/logo.svg",
       },
       data: { url: "https://infra-ai-dun.vercel.app/app" },
     },
@@ -196,7 +215,8 @@ const notifications = [
     web: {
       notification: {
         title: "Enhance Your Strategy",
-        body: "Use Infra-AI to improve company strategy through intelligent insights. Revisit today.",
+        body: "Use Infragen to improve company strategy through intelligent insights. Revisit today.",
+        icon: "https://infra-ai-dun.vercel.app/logo.svg",
       },
       data: { url: "https://infra-ai-dun.vercel.app/app" },
     },
