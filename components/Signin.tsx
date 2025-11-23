@@ -18,6 +18,7 @@ import { toast } from "sonner";
 import { useState } from "react";
 import { LucideLoaderCircle } from "lucide-react";
 import { useRouter } from "next/navigation";
+import { Logo } from "./navbar-05/logo";
 
 const formSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters long"),
@@ -68,8 +69,9 @@ export const SignUp = () => {
   return (
     <div className="min-h-screen flex items-center justify-center">
       <div className="max-w-xs w-full flex flex-col items-center">
+        <Logo Text={false} />
         <p className="my-8 text-xl font-bold tracking-tight">
-          Sign up for Shadcn UI Blocks
+          Sign up for INFRAGEN
         </p>
 
         <Form {...form}>

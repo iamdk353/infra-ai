@@ -1,8 +1,8 @@
 import { Button } from "@/components/ui/button";
-import { Logo } from "./logo";
 import { Search } from "lucide-react";
 import Link from "next/link";
 import { ModeToggle } from "../ThemeToggle";
+import { Logo } from "./logo";
 
 const Navbar05Page = () => {
   return (
@@ -10,8 +10,7 @@ const Navbar05Page = () => {
       <nav className="fixed top-6 inset-x-4 h-16 bg-background border dark:border-slate-700/70 max-w-screen-xl mx-auto rounded-full">
         <div className="h-full flex items-center justify-between mx-auto px-4">
           <div className="flex items-center gap-2 md:gap-6">
-            <Logo className="shrink-0" />
-
+            <Logo width={40} height={40} className="my-7" />
             <div className="relative hidden md:block"></div>
           </div>
 

@@ -3,6 +3,7 @@
 import { Moon, Sun } from "lucide-react";
 import { useEffect, useState } from "react";
 import { ModeToggle } from "./ThemeToggle";
+import { Logo } from "./navbar-05/logo";
 
 export default function Footer() {
   const [isDark, setIsDark] = useState(true);
@@ -28,7 +29,8 @@ export default function Footer() {
       <div className="max-w-6xl mx-auto px-4 py-12">
         <div className="grid md:grid-cols-3 gap-12 mb-12">
           <div>
-            <h3 className="font-bold text-lg mb-4">Your AI Planning System</h3>
+            <Logo />
+            <h3 className="font-bold text-lg my-4">Your AI Planning System</h3>
             <p className="text-muted-foreground text-sm">
               Transform your ideas into actionable plans with AI-powered
               personalization.
@@ -56,7 +58,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-border pt-8 text-center text-sm text-muted-foreground">
+        <div className="border-t border-border pt-8 text-center text-sm text-muted-foreground mt-4">
           <p>&copy; 2025 Your AI Planning System. All rights reserved.</p>
         </div>
       </div>

@@ -18,6 +18,7 @@ import { toast } from "sonner";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { LucideLoaderCircle } from "lucide-react";
+import { Logo } from "./navbar-05/logo";
 
 const formSchema = z.object({
   email: z.string().email(),
@@ -66,8 +67,9 @@ const Login = () => {
   return (
     <div className="min-h-screen flex items-center justify-center">
       <div className="max-w-xs w-full flex flex-col items-center">
+        <Logo Text={false} />
         <p className="m-8 text-xl font-bold tracking-tight">
-          Log in to Shadcn UI Blocks
+          Log in to INFRAGEN
         </p>
 
         <Form {...form}>
